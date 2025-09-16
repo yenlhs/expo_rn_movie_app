@@ -5,8 +5,8 @@ import { Image, TextInput, View } from "react-native";
 type SearchBarProps = {
 	onPress?: () => void;
 	placeholder: string;
-	onChangeText: (text: string) => void;
-	value: string;
+	onChangeText?: (text: string) => void;
+	value?: string;
 };
 
 const SearchBar = ({
